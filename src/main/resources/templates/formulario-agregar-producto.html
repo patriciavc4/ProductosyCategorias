@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Agregar Producto</title>
+</head>
+<body>
+<h1>Agregar Producto</h1>
+<a href="/productos">Regresar</a><br><br>
+<form action="/productos/guardar" method="post" th:object="${producto}">
+    Nombre:
+    <input type="text" th:field="*{nombreProducto}" /><br><br>
+    Precio:
+    <input type="number" th:field="*{precioProducto}" /><br><br>
+    Categoría:
+    <select th:field="*{categoria.idCategoria}">
+        <option th:each="c:${categorias}"
+                th:value="${c.idCategoria}"
+                th:text="${c.nombreCategoria}">
+        </option>
+    </select><br><br>
+    <button type="submit">Guardar</button>
+</form>
+</body>
+</html>

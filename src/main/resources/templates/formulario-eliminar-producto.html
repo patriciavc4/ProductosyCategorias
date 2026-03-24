@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Eliminar Producto</title>
+</head>
+<body>
+    <h1>Eliminar Producto</h1>
+    <a href="/productos">Cancelar</a><br><br>
+    <form action="/productos/eliminar" method="post" th:object="${producto}">
+        <input type="hidden" th:field="*{idProducto}" />
+        Nombre:
+        <input type="text" th:field="*{nombreProducto}" disabled /><br><br>
+        Precio:
+        <input type="number" th:field="*{precioProducto}" disabled /><br><br>
+        Categoría:
+        <select th:field="*{categoria.idCategoria}" disabled>
+            <option th:each="c:${categorias}"
+                    th:value="${c.idCategoria}"
+                    th:text="${c.nombreCategoria}">
+            </option>
+        </select><br><br>
+        <button type="submit">Eliminar</button><br><br>
+    </form>
+</body>
+</html>

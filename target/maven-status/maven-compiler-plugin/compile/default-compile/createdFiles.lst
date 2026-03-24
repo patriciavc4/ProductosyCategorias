@@ -1,0 +1,10 @@
+com\upiiz\tienda\models\Producto.class
+com\upiiz\tienda\dto\ProductoDto.class
+com\upiiz\tienda\services\CategoriaService.class
+com\upiiz\tienda\controllers\HomeController.class
+com\upiiz\tienda\dto\CategoriaDto.class
+com\upiiz\tienda\models\Categoria.class
+com\upiiz\tienda\TiendaApplication.class
+com\upiiz\tienda\services\ProductoService.class
+com\upiiz\tienda\controllers\ProductoController.class
+com\upiiz\tienda\controllers\CategoriaController.class
